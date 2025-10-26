@@ -1,0 +1,5 @@
+{
+  "name": "Finance Stress Test Simulation",
+  "description": "A web interface for the Finance Stress Test Simulation API. Users can select portfolios, define stress scenarios, and visualize the analysis results.",
+  "requestFramePermissions": []
+}
